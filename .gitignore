@@ -1,0 +1,4 @@
+# .gitignore para projetos Node.js
+node_modules/
+.env
+dist/
